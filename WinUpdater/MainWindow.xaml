@@ -24,11 +24,33 @@
 
         <ui:TitleBar
             x:Name="MainTitleBar"
-            Foreground="Gray"
             Grid.Row="0"
-            Height="32"
-            Title="{Binding AppTitle, Mode=OneWay}"
-            Icon="/Assets/WinUpdater.ico" />
+            Height="38"
+            Foreground="Gray">
+            <ui:TitleBar.Header>
+                <StackPanel
+                    Margin="12,6,0,0"
+                    VerticalAlignment="Center"
+                    Orientation="Horizontal">
+
+                    <!-- Icon -->
+                    <Image
+                        Width="24"
+                        Height="24"
+                        Margin="0,0,8,0"
+                        VerticalAlignment="Center"
+                        RenderOptions.BitmapScalingMode="HighQuality"
+                        Source="pack://application:,,,/Assets/WinUpdater.ico" />
+
+                    <!-- App-Titel -->
+                    <TextBlock
+                        VerticalAlignment="Center"
+                        FontSize="13"
+                        Foreground="Gray"
+                        Text="{Binding AppTitle, Mode=OneWay}" />
+                </StackPanel>
+            </ui:TitleBar.Header>
+        </ui:TitleBar>
 
         <Grid Grid.Row="1">
             <Grid.ColumnDefinitions>
